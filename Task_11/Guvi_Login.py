@@ -58,7 +58,7 @@ def test_submit_button(driver):
     assert login_button.is_enabled()
 
 
-#   Positive login (REQUIRED by question)
+#   Positive login
 def test_valid_login(driver):
     go_to_login_page(driver)
 
