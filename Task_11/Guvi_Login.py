@@ -62,8 +62,8 @@ def test_submit_button(driver):
 def test_valid_login(driver):
     go_to_login_page(driver)
 
-    driver.find_element(By.ID, "email").send_keys("senthilskumar032@gmail.com")
-    driver.find_element(By.ID, "password").send_keys("a11Black$")
+    driver.find_element(By.ID, "email").send_keys("senthil123@gmail.com") # Wrong Credentials
+    driver.find_element(By.ID, "password").send_keys("Password.123")
 
     driver.find_element(By.ID, "login-btn").click()
 
@@ -79,8 +79,8 @@ def test_valid_login(driver):
 def test_invalid_login(driver):
     go_to_login_page(driver)
 
-    driver.find_element(By.ID, "email").send_keys("wrong@test.com")
-    driver.find_element(By.ID, "password").send_keys("wrong123")
+    driver.find_element(By.ID, "email").send_keys("senthil123@gmail.com")
+    driver.find_element(By.ID, "password").send_keys("Password.123")
 
     driver.find_element(By.ID, "login-btn").click()
 
